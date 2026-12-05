@@ -1,44 +1,17 @@
 {
-  "rewrites": [
+  "routes": [
     {
-      "source": "/",
+      "src": "/.*",
       "has": [
         {
           "type": "host",
-          "value": "ricainstalacoes.com.br"
+          "value": "(www\\.)?ricainstalacoes\\.com\\.br"
         }
       ],
-      "destination": "/partnerships/rica-instalacoes/index.html"
+      "dest": "/partnerships/rica-instalacoes/index.html"
     },
     {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.ricainstalacoes.com.br"
-        }
-      ],
-      "destination": "/partnerships/rica-instalacoes/index.html"
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "ricainstalacoes.com.br"
-        }
-      ],
-      "destination": "/partnerships/rica-instalacoes/index.html"
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.ricainstalacoes.com.br"
-        }
-      ],
-      "destination": "/partnerships/rica-instalacoes/index.html"
+      "handle": "filesystem"
     }
   ]
 }
