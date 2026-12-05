@@ -325,7 +325,7 @@ async function gCheck(){
 document.getElementById('gate-btn').addEventListener('click',gCheck);
 document.getElementById('gate-token').addEventListener('keydown',e=>{if(e.key==='Enter')gCheck();});
 document.body.classList.add('locked');
-try{ if(sessionStorage.getItem('rica-gate')===gDate(0)) gUnlock(); }catch(e){}
+if(/(^|\.)ricainstalacoes\.com\.br$/.test(location.hostname)){gUnlock();}else{try{ if(sessionStorage.getItem('rica-gate')===gDate(0)) gUnlock(); }catch(e){}}
 
 document.getElementById("brand-img").src=document.querySelector(".hero__badge img").src;
 document.getElementById("gate-img").src=document.querySelector(".hero__badge img").src;
