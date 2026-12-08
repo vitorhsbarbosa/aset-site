@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Rica Instalações — Climatização e Ar-condicionado em Osasco</title>
 <meta name="description" content="Especialista em climatização: instalação, manutenção, higienização e infraestrutura de ar-condicionado em Osasco e região. Mais de 16 anos de experiência."/>
-<meta name="robots" content="noindex, nofollow"/>
-<link rel="canonical" href="https://aset-ai.com/partnerships/rica-instalacoes/"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://www.ricainstalacoes.com.br/"/>
 <meta property="og:title" content="Rica Instalações — Climatização e Ar-condicionado"/>
 <meta property="og:description" content="Instalação, manutenção, higienização e infraestrutura de ar-condicionado em Osasco e região. Chame no WhatsApp."/>
 <meta property="og:type" content="website"/>
@@ -325,7 +325,7 @@ async function gCheck(){
 document.getElementById('gate-btn').addEventListener('click',gCheck);
 document.getElementById('gate-token').addEventListener('keydown',e=>{if(e.key==='Enter')gCheck();});
 document.body.classList.add('locked');
-if(/(^|\.)ricainstalacoes\.com\.br$/.test(location.hostname)){gUnlock();var rm=document.querySelector('meta[name="robots"]');if(rm)rm.setAttribute('content','index,follow');}else{try{ if(sessionStorage.getItem('rica-gate')===gDate(0)) gUnlock(); }catch(e){}}
+if(/(^|\.)ricainstalacoes\.com\.br$/.test(location.hostname)){gUnlock();}else{var rm=document.querySelector('meta[name="robots"]');if(rm)rm.setAttribute('content','noindex,nofollow');try{ if(sessionStorage.getItem('rica-gate')===gDate(0)) gUnlock(); }catch(e){}}
 
 document.getElementById("brand-img").src=document.querySelector(".hero__badge img").src;
 document.getElementById("gate-img").src=document.querySelector(".hero__badge img").src;
