@@ -11,6 +11,19 @@
       "dest": "/partnerships/rica-instalacoes/index.html"
     },
     {
+      "src": "/partnerships/rica-instalacoes.*",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?aset-ai\\.com"
+        }
+      ],
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
+      "continue": true
+    },
+    {
       "handle": "filesystem"
     }
   ]
